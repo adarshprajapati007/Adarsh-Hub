@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Adarsh Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Adarsh</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>Hi, I'm Adarsh 👋</h1>
+  <h2 id="typing"></h2>
+
+  <button onclick="toggleMode()">🌙 Dark Mode</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>BTech student passionate about full stack development and problem solving.</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skill"><p>HTML</p><div class="bar"><div style="width:90%"></div></div></div>
+  <div class="skill"><p>CSS</p><div class="bar"><div style="width:85%"></div></div></div>
+  <div class="skill"><p>JavaScript</p><div class="bar"><div style="width:80%"></div></div></div>
+  <div class="skill"><p>Python</p><div class="bar"><div style="width:75%"></div></div></div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Education</h2>
+  <p>BTech in Computer Science</p>
+  <p>AKTU University</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Task Manager</h3>
+    <button onclick="openPreview('https://example.com')">Live Preview</button>
+    <a href="#"><button>GitHub</button></a>
+  </div>
+
+  <div class="card">
+    <h3>Space Fighter Game</h3>
+    <button onclick="openPreview('https://example.com')">Live Demo</button>
+    <a href="#"><button>GitHub</button></a>
+  </div>
+
+</section>
+
+<!-- RESUME SECTION -->
+<section id="resume">
+  <h2>My Resume</h2>
+
+  <p><strong>Name:</strong> Adarsh Prajapati</p>
+  <p><strong>Education:</strong> BTech in Computer Science (AKTU)</p>
+  <p><strong>Skills:</strong> HTML, CSS, JavaScript, Python, Java</p>
+
+  <p><strong>Projects:</strong></p>
+  <ul>
+    <li>Task Manager (Full Stack Web App)</li>
+    <li>Space Fighter Game (Python Arcade)</li>
+    <li>Portfolio Website (HTML, CSS, JavaScript)</li>
+  </ul>
+
+  <p><strong>Experience:</strong> Deloitte Cyber Security Virtual Internship</p>
+
+  <p><strong>Strengths:</strong> Problem Solving, Quick Learner, Team Player</p>
+
+  <p>
+    <a href="resume.pdf" target="_blank">👉 Click here to view my full resume</a>
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+  <ul>
+    <li>Web Development</li>
+    <li>Frontend Design</li>
+    <li>Python Projects</li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <h3>Quick Contact</h3>
+
+  <a href="mailto:your@email.com">
+    <button>📧 Email Me</button>
+  </a>
+
+  <a href="https://wa.me/91XXXXXXXXXX" target="_blank">
+    <button>💬 WhatsApp</button>
+  </a>
+
+  <br><br>
+
+  <form action="https://formsubmit.co/your@email.com" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required><br>
+    <input type="email" name="email" placeholder="Your Email" required><br>
+    <textarea name="message" placeholder="Message" required></textarea><br>
+    <button type="submit">Send Message</button>
+  </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Adarsh Prajapati</p>
+  <p>
+    <a href="#">LinkedIn</a> | 
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+  <span onclick="closePreview()">❌</span>
+  <iframe id="frame"></iframe>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

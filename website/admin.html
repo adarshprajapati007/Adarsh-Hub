@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Adarsh Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Modal -->
+    <div class="login-modal" id="loginModal">
+        <div class="login-box">
+            <h3><i class="fas fa-lock"></i> Admin Login</h3>
+            <input type="password" id="adminPassword" placeholder="Enter password" maxlength="20">
+            <button onclick="loginAdmin()">Login</button>
+            <p id="loginError" class="error"></p>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div class="admin-dashboard" id="adminDashboard" style="display: none;">
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="container">
+                <h1><i class="fas fa-cogs"></i> Admin Panel</h1>
+                <button class="logout-btn" onclick="logoutAdmin()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </header>
+
+        <!-- Create Post Form -->
+        <section class="create-post">
+            <div class="container">
+                <h2><i class="fas fa-plus"></i> Create New Post</h2>
+                <form id="postForm" class="post-form">
+                    <div class="form-group">
+                        <input type="text" id="postTitle" placeholder="Post Title" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="postDescription" placeholder="Description..." required></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <select id="postCategory" required>
+                                <option value="">Select Category</option>
+                                <option value="tech">Tech</option>
+                                <option value="products">Products</option>
+                                <option value="news">News</option>
+                                <option value="personal">Personal</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="file" id="postImage" accept="image/*">
+                            <small>Optional: Upload image (max 5MB)</small>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Publish Post
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Posts Management -->
+        <section class="posts-management">
+            <div class="container">
+                <h2><i class="fas fa-list"></i> Manage Posts (<span id="postsCount">0</span>)</h2>
+                <div class="posts-list" id="adminPostsList">
+                    <!-- Posts will be populated by JS -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>
